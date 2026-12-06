@@ -1,6 +1,6 @@
 {
   "name": "iterative-refinement-solver",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Iterative refinement for linear systems by re-solving with residual corrections.",
   "type": "module",
   "main": "src/index.js",
